@@ -13,7 +13,7 @@
 1. Install Python 3.10 or newer.
 2. Open a terminal in this folder.
 3. Run `pip install -r requirements.txt`.
-4. Set `ANTHROPIC_API_KEY` to enable AI test generation and Ask Om.
+4. Set to enable AI test generation and Ask Om.
 5. Optional: set `TWILIO_SID`, `TWILIO_TOKEN`, and `TWILIO_FROM` for SMS OTP.
 6. Run `streamlit run app.py`.
 
