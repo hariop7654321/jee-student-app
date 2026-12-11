@@ -1,0 +1,5 @@
+streamlit>=1.36
+anthropic>=0.40
+pandas>=2.0
+pypdf>=4.0
+twilio>=9.0
